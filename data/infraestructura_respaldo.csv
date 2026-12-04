@@ -1,0 +1,6 @@
+zona,semaforo,cruce,ciclovia
+Centro,1,1,1
+Oriente,0,1,0
+Norte,1,0,0
+Poniente,0,0,0
+Sur,1,1,0
